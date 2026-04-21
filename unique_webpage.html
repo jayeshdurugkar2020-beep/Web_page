@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abyssal Light: The Science of Bioluminescence</title>
+    <style>
+        :root {
+            --bg-color: #0b0f19;
+            --text-color: #e2e8f0;
+            --accent-color: #0ea5e9;
+            --highlight-color: #10b981;
+            --aside-bg: #1e293b;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Semantic Header & Nav */
+        header {
+            background-color: rgba(15, 23, 42, 0.9);
+            border-bottom: 2px solid var(--accent-color);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Semantic Main Area */
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            gap: 2rem;
+        }
+
+        /* Semantic Article */
+        article {
+            flex: 3;
+            min-width: 300px;
+            background: #111827;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.5);
+        }
+
+        article header h1 {
+            color: var(--accent-color);
+            margin-top: 0;
+        }
+
+        /* Semantic Section */
+        section {
+            margin-bottom: 2.5rem;
+        }
+
+        /* Semantic Mark */
+        mark {
+            background-color: rgba(16, 185, 129, 0.3);
+            color: #34d399;
+            padding: 0.1rem 0.3rem;
+            border-radius: 3px;
+        }
+
+        /* Semantic Time */
+        time {
+            color: #94a3b8;
+            font-style: italic;
+            display: block;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Semantic Figure & Figcaption */
+        figure {
+            margin: 2rem 0;
+            background: #000;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #334155;
+        }
+
+        figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        figcaption {
+            padding: 1rem;
+            text-align: center;
+            background: #1e293b;
+            font-size: 0.9rem;
+            color: #cbd5e1;
+            font-style: italic;
+        }
+
+        /* Semantic Details & Summary */
+        details {
+            background: var(--aside-bg);
+            border-left: 4px solid var(--accent-color);
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 4px;
+        }
+
+        summary {
+            font-weight: bold;
+            cursor: pointer;
+            color: var(--accent-color);
+        }
+
+        summary:hover {
+            color: #38bdf8;
+        }
+
+        /* Semantic Aside */
+        aside {
+            flex: 1;
+            min-width: 250px;
+            background: var(--aside-bg);
+            padding: 2rem;
+            border-radius: 12px;
+            height: fit-content;
+            position: sticky;
+            top: 5rem;
+        }
+
+        aside h3 {
+            color: var(--highlight-color);
+            margin-top: 0;
+        }
+
+        /* Media Elements */
+        .media-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-top: 2rem;
+            background: #0f172a;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+
+        audio, video {
+            width: 100%;
+            border-radius: 8px;
+            outline: none;
+        }
+
+        /* Semantic Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(15, 23, 42, 0.9);
+            border-top: 1px solid #334155;
+            margin-top: 3rem;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Semantic Header and Nav -->
+    <header>
+        <nav>
+            <div class="logo" style="font-size: 1.5rem; font-weight: 800; color: var(--highlight-color);">AbyssalLight</div>
+            <div>
+                <a href="#discovery">Discovery</a>
+                <a href="#mechanism">Mechanism</a>
+                <a href="#media">Media</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Semantic Main container -->
+    <main>
+        
+        <!-- Semantic Article -->
+        <article>
+            <header>
+                <h1>The Phenomenon of Deep-Sea Bioluminescence</h1>
+                <!-- Semantic Time -->
+                <p>Published on <time datetime="2026-04-21T10:00:00Z">April 21, 2026</time></p>
+            </header>
+
+            <!-- Semantic Section -->
+            <section id="discovery">
+                <h2>A Light in the Dark</h2>
+                <p>In the vast, crushing depths of the ocean where sunlight cannot reach, a different kind of illumination exists. <mark>Bioluminescence</mark> is the production and emission of light by a living organism. It occurs widely in marine vertebrates and invertebrates.</p>
+                
+                <!-- Semantic Details and Summary -->
+                <details>
+                    <summary>Why do creatures glow in the dark?</summary>
+                    <p>Organisms use bioluminescence for several crucial survival tactics: attracting prey, defending against predators (by startling them or creating a smokescreen of glowing fluid), and communicating with mates in the pitch-black abyss.</p>
+                </details>
+
+                <details>
+                    <summary>Is it hot like a lightbulb?</summary>
+                    <p>No, bioluminescence is often referred to as "cold light" because less than 20% of the light generates thermal radiation, or heat. This efficiency is necessary so the organism doesn't burn itself.</p>
+                </details>
+            </section>
+
+            <section id="mechanism">
+                <h2>The Chemical Reaction</h2>
+                <p>The glowing effect is primarily driven by two chemicals: luciferin and luciferase. The exact structure of these molecules dictates the color of the light, which is most commonly blue or green in the ocean.</p>
+                
+                <!-- Semantic Figure and Figcaption -->
+                <figure>
+                    <!-- Using a placeholder image for demonstration -->
+                    <img src="https://images.unsplash.com/photo-1551244072-5d12893278ab?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="A glowing jellyfish in the dark water">
+                    <figcaption>Figure 1: A deep-sea jellyfish utilizing bioluminescence to attract microscopic prey.</figcaption>
+                </figure>
+            </section>
+
+            <section id="media">
+                <h2>Expedition Media</h2>
+                <p>Experience the sights and sounds of the deep ocean trench expeditions.</p>
+                
+                <div class="media-container">
+                    <!-- Semantic Video -->
+                    <div>
+                        <h4>Deep Sea Dive Recording (Example Video)</h4>
+                        <video controls poster="https://images.unsplash.com/photo-1618365908648-e71bd5716cba?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80">
+                            <!-- Placeholder video link -->
+                            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+
+                    <!-- Semantic Audio -->
+                    <div>
+                        <h4>Hydrophone Ambient Recording</h4>
+                        <audio controls>
+                            <!-- Placeholder audio link -->
+                            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                </div>
+            </section>
+
+        </article>
+
+        <!-- Semantic Aside -->
+        <aside>
+            <h3>Quick Facts</h3>
+            <ul>
+                <li>Over <strong>75%</strong> of deep-sea animals produce their own light.</li>
+                <li>Blue light travels furthest in water, which is why most marine bioluminescence is blue.</li>
+                <li>Some predators, like the Stoplight Loosejaw fish, can produce red light to act as a sniper scope.</li>
+            </ul>
+            
+            <hr style="border-color: #334155; margin: 2rem 0;">
+            
+            <h3>Related Expeditions</h3>
+            <p>Read more about the Mariana Trench rover missions from 2025 where new glowing species were discovered.</p>
+        </aside>
+
+    </main>
+
+    <!-- Semantic Footer -->
+    <footer>
+        <p>&copy; 2026 AbyssalLight Research Institute. Created for semantic HTML5 demonstration.</p>
+    </footer>
+
+</body>
+</html>
